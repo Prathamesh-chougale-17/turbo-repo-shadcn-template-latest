@@ -7,6 +7,6 @@
       "@repo/ui/*": ["*"]
     }
   },
-  "include": ["src"],
+  "include": ["src", "lib"],
   "exclude": ["node_modules", "dist"]
 }
