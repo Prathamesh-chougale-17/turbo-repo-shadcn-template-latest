@@ -4,14 +4,6 @@ export default function Home() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center p-24">
       <div className="mb-2 flex w-full max-w-5xl flex-col items-center justify-center">
-        {/* <Image
-          loader={myLoader}
-          src="logo.png"
-          alt="Logo"
-          width={180}
-          height={37}
-          priority
-        /> */}
         <div className="mt-12 flex w-full flex-col items-center gap-2">
           <h1 className="text-4xl font-extrabold leading-tight tracking-tighter sm:text-5xl md:text-6xl">
             Welcome to{" "}
